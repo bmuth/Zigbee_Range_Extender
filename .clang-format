@@ -1,0 +1,17 @@
+﻿---
+BasedOnStyle: Microsoft
+AccessModifierOffset: '0'
+AlignAfterOpenBracket: Align
+AlignConsecutiveDeclarations: 'false'
+IndentWidth: '4'
+Language: Cpp
+SpaceAfterCStyleCast: 'true'
+SpaceAfterTemplateKeyword: 'true'
+SpaceBeforeAssignmentOperators: 'true'
+SpaceBeforeCpp11BracedList: 'true'
+SpaceBeforeParens: Always
+SpaceInEmptyParentheses: 'false'
+TabWidth: '4'
+UseTab: ForIndentation
+
+...
